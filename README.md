@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=220&section=header&text=Himanshu%20Upreti&fontSize=50&fontColor=0f172a&animation=twinkling&fontAlignY=35&desc=Software%20Developer&descSize=20&descAlignY=55" alt="Himanshu Upreti - Software Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Software+Developer;MERN+Stack+%7C+MongoDB%2C+Express%2C+React%2C+Node.js;C%2B%2B+%7C+C+%7C+Java+%7C+Python+%7C+JavaScript;Exploring+AI" alt="Typing animation listing my skills" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Software+Developer;MERN+Stack+%7C+MongoDB%2C+Express%2C+React%2C+Node.js;C%2B%2B+%7C+C+%7C+Java+%7C+Python+%7C+JavaScript+%7C+SQL;AI+%7C+Machine+Learning+%7C+Generative+AI" alt="Typing animation listing my skills" />
 
 <br/>
 
@@ -20,11 +20,11 @@ const himanshu = {
   name: "Himanshu Upreti",
   title: "Software Developer",
   stack: {
-    languages: ["C++", "C", "Java", "Python", "JavaScript"],
+    languages: ["C++", "C", "Java", "Python", "JavaScript", "SQL"],
     frontend: ["HTML", "CSS", "React"],
     backend: ["Node.js", "Express"],
     database: ["MongoDB"],
-    interests: ["AI"],
+    interests: ["Artificial Intelligence", "Machine Learning", "Generative AI"],
   },
 };
 ```
@@ -36,6 +36,7 @@ const himanshu = {
 **Languages**
 
 <img src="https://skillicons.dev/icons?i=cpp,c,java,python,js" alt="C++, C, Java, Python, JavaScript" />
+<img src="https://img.shields.io/badge/SQL-7dd3fc?style=for-the-badge" alt="SQL" />
 
 **Frontend**
 
@@ -48,7 +49,9 @@ const himanshu = {
 **Database and AI**
 
 <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" />
-<img src="https://img.shields.io/badge/AI-7dd3fc?style=for-the-badge" alt="AI" />
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-7dd3fc?style=for-the-badge" alt="Artificial Intelligence" />
+<img src="https://img.shields.io/badge/Machine%20Learning-7dd3fc?style=for-the-badge" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/Generative%20AI-7dd3fc?style=for-the-badge" alt="Generative AI" />
 
 ---
 
